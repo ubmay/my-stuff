@@ -1,0 +1,7 @@
+[general]
+import = [
+    "~/.config/alacritty/themes/green.toml"
+]
+
+[window]
+padding = {x = 6, y = 6}

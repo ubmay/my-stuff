@@ -1,0 +1,39 @@
+# Mariana (ported from Sublime Text 4)
+# Source https//github.com/mbadolato/iTerm2-Color-Schemes/blob/master/alacritty/Mariana.yml
+
+# Default colors
+[colors.primary]
+foreground = '#dbe0d7'
+background = '#000000'
+
+# Cursor colors
+[colors.cursor]
+cursor = '#65768d'
+text = '#dbe0d7'
+
+# Normal colors
+[colors.normal]
+black   = '#171421'
+red     = '#836247'
+green   = '#4a9464'
+yellow  = '#a98944'
+blue    = '#6a89b4'
+magenta = '#8c5768'
+cyan    = '#81ab4e'
+white   = '#dbe0d7'
+
+# Bright colors
+[colors.bright]
+black   = '#494f47'
+red     = '#b5966f'
+green   = '#93d3aa'
+yellow  = '#efc950'
+blue    = '#a8d4eb'
+magenta = '#d3537c'
+cyan    = '#beda9c'
+white   = '#f3fff1'
+
+# Selection colors
+[colors.selection]
+background = '#4e5a65'
+text = '#d8dee9'
